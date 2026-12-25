@@ -31,7 +31,7 @@ These features contact other services. Like any website, each service sees your 
 | Currency conversions | open.er-api.com | A request for today's rates |
 | Listen | radio-browser.info, audius.co, archive.org and the stations you play | What you search for and play, and your Windows region for stations near you |
 | Calendar, if you add a link | The address you typed | A request for your calendar |
-| Better live captions | huggingface.co | A request for the speech model, once |
+| Dictation, auto captions and reading voices, after you say yes | huggingface.co | A request for the speech model or the voice, once |
 | Recording, version from the website only | github.com | A request for the recording tools, once |
 | Updates, version from the website only | github.com | A request for the latest version |
 
