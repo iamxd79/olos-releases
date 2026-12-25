@@ -1,6 +1,6 @@
 # oloS privacy policy
 
-Last updated: December 24, 2026
+Last updated: December 25, 2026
 
 oloS is a desktop app for Windows made by xD79. It has no account, no ads and no usage tracking.
 
@@ -10,10 +10,15 @@ oloS keeps these on your PC only, in its own folder:
 
 - Your settings, apps kept in the Dock, tasks, notes, reminders and Shelf.
 - Clipboard history, encrypted with your Windows account. You can clear it or turn it off in Settings.
+- Your notifications of the last seven days, only if you turn this on. Sign-in codes, card and account numbers are hidden before they are written.
+- The words found in your oloS screenshots, so Search can find them.
+- The lyrics of songs you played.
 - The time you spend in each app, if screen time is on. You can turn it off in Settings.
 - What you play in Listen, to suggest similar things.
 
-Dictation, voice commands, read aloud, live captions and text recognition run on your PC. Your voice, your texts and your pictures are not sent anywhere for them.
+These files are locked with your Windows account: another account, or someone who takes the disk, cannot read them. Your settings, app shortcuts, text snippets, saved screenshots and recordings are ordinary files. Settings, Privacy shows what is kept and erases it in one click.
+
+Dictation, voice commands, read aloud, live captions, their translation into English and text recognition run on your PC. Your voice, your texts and your pictures are not sent anywhere for them.
 
 oloS watches the keyboard and the mouse for its shortcuts, your text snippets and its panels. What you type is not saved or sent.
 
@@ -25,13 +30,14 @@ These features contact other services. Like any website, each service sees your 
 
 | Feature | Service | What is sent |
 | --- | --- | --- |
-| Synced lyrics | lrclib.net | The title, artist and length of the song playing |
-| Weather, if you turn it on | open-meteo.com | The city you typed |
-| Crypto prices, if you turn them on | coingecko.com | The coins you chose |
+| Lyrics, after you say yes on the Music page | lrclib.net | The title, artist and length of the song playing |
+| Weather, if you turn it on | api.met.no (Norwegian Meteorological Institute) | The position of your city, rounded to about a kilometre. The name of the city stays on your PC |
+| Crypto prices, if you turn them on | Our relay (Cloudflare), which asks coinmarketcap.com for everybody. If it does not answer, coingecko.com | The coins you chose |
 | Currency conversions | open.er-api.com | A request for today's rates |
 | Listen | radio-browser.info, audius.co, archive.org and the stations you play | What you search for and play, and your Windows region for stations near you |
 | Calendar, if you add a link | The address you typed | A request for your calendar |
-| Dictation, auto captions and reading voices, after you say yes | huggingface.co | A request for the speech model or the voice, once |
+| Dictation and auto captions, after you say yes | huggingface.co | A request for the speech model, once |
+| Reading voices, after you say yes | github.com | A request for the voice, once |
 | Recording, version from the website only | github.com | A request for the recording tools, once |
 | Updates, version from the website only | github.com | A request for the latest version |
 
